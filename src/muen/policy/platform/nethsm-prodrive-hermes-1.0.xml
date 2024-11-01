@@ -4,7 +4,7 @@
   <boolean name="hsuart_supported" value="true"/>
   <boolean name="xhcidbg_supported" value="false"/>
 	<boolean name="uefi_gop_rmrr_access" value="false"/>
-	<boolean name="dbgserver_sink_serial" value="true" />
+	<!-- <boolean name="dbgserver_sink_serial" value="true" /> -->
   <boolean name="trng_available" value="true" />
  </config>
  <mappings>
