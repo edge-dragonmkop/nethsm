@@ -82,7 +82,7 @@ while ! is_on; do printf "." ; sleep 1; done
 echo
 
 echo "waiting for installer to finish (power off)"
-while is_on; do printf "." ; sleep 5; done
+while is_on; do printf "." ; sleep 2; done
 echo
 
 echo "ejecting installer image"
